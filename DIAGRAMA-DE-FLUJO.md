@@ -8,7 +8,7 @@
 
 # Tercer diagrama de flujo
 
-https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/84358491_2843868882369110_3478500683114610688_n.png?_nc_cat=111&_nc_ohc=mAWuXjXjyTQAX8kwt3U&_nc_ht=scontent.fuio13-1.fna&oh=b00c2c42c4047c82f588dc9954d91bc3&oe=5EC3AE7F
+![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/84358491_2843868882369110_3478500683114610688_n.png?_nc_cat=111&_nc_ohc=mAWuXjXjyTQAX8kwt3U&_nc_ht=scontent.fuio13-1.fna&oh=b00c2c42c4047c82f588dc9954d91bc3&oe=5EC3AE7F)
 
 
 # Cuarto digrama de flujo
