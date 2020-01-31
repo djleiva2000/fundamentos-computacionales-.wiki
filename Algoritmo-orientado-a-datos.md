@@ -1,0 +1,2 @@
+# Algoritmo orientado a datos
+![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/83747962_469279800410210_6650257701051826176_n.jpg?_nc_cat=104&_nc_ohc=IhFcjyLq8ZUAX8nljGK&_nc_ht=scontent.fuio13-1.fna&oh=ac1eb2972eeb63e79b4768b81a8d511e&oe=5ED0E970)
